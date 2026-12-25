@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
