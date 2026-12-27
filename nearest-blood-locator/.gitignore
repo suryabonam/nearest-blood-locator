@@ -33,3 +33,14 @@ yarn-error.log*
 *.tmp
 .cache/
 .temp/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
