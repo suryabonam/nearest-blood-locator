@@ -22,7 +22,7 @@ export default function BloodBankDashboard() {
     const [addForm, setAddForm] = useState({ bloodGroup: '', quantity: '' });
     const [showBankForm, setShowBankForm] = useState(false);
 
-    const API_URL = "http://localhost:5000/api";
+    const API_URL = "https://nearest-blood-locator.onrender.com/api";
     const token = localStorage.getItem('token');
 
     useEffect(() => {

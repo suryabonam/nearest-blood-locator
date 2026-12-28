@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './Dashboard.css'; // Reusing dashboard styles for card layout
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://nearest-blood-locator.onrender.com/api";
 
 export default function BloodStockPublic() {
     const [stock, setStock] = useState([]);

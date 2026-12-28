@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useAuth } from '../context/AuthContext';
 import './BloodBankList.css'; // Reusing existing list styles
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://nearest-blood-locator.onrender.com/api";
 
 export default function BloodBankListUser() {
     const { user } = useAuth();

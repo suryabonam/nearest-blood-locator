@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import './AddBloodBankForm.css';
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://nearest-blood-locator.onrender.com/api";
 
 export default function AddBloodBankForm() {
     const { user } = useAuth();

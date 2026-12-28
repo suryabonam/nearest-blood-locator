@@ -2,7 +2,7 @@
 // This file centralizes all API calls for easy maintenance
 
 // Base URL for the backend API
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://nearest-blood-locator.onrender.com/api';
 
 // Helper function to handle API responses
 const handleResponse = async (response) => {

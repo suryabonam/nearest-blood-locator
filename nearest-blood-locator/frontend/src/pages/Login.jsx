@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import "./Login.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://nearest-blood-locator.onrender.com/api";
 
 export default function Login() {
   const { user, login } = useAuth();

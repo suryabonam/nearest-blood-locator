@@ -21,7 +21,7 @@ export default function Dashboard() {
         setSearchMeta({ type: searchType, bloodGroup });
         setSearchResults(null);
 
-        const API_URL = "http://localhost:5000/api";
+        const API_URL = "https://nearest-blood-locator.onrender.com/api";
         let endpoint = "";
 
         if (searchType === 'donor') {

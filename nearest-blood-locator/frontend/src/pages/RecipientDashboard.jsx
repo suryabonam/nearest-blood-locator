@@ -22,7 +22,7 @@ export default function RecipientDashboard() {
     const [message, setMessage] = useState({ type: '', text: '' });
     const [showForm, setShowForm] = useState(false);
 
-    const API_URL = "http://localhost:5000/api";
+    const API_URL = "https://nearest-blood-locator.onrender.com/api";
     const token = localStorage.getItem('token');
 
     useEffect(() => {
